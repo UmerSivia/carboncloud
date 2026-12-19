@@ -1,0 +1,8 @@
+name = "carboncloud-api"
+main = "src/index.js"
+compatibility_date = "2025-06-01"
+
+[vars]
+# Allowed browser origins, comma-separated (scheme + host, no path, no trailing slash).
+ALLOWED_ORIGINS = "https://umersivia.github.io,http://localhost:8000"
+# The API key is NOT here. It is stored with:  npx wrangler secret put EM_API_KEY
